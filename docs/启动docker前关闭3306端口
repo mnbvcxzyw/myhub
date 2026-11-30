@@ -1,0 +1,5 @@
+1，查看mysql服务名称
+sc query state= all | findstr /i mysql
+
+2.停止服务
+net stop MySQL801
